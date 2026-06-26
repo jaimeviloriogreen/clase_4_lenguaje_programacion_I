@@ -1,0 +1,3 @@
+El origen del lenguaje Python se remonta a finales de los años 80, cuando Guido van Rossum, un programador holandés, comenzó a desarrollar un nuevo lenguaje como proyecto personal durante su tiempo en el Centro para Matemáticas e Informática (CWI). Su objetivo era crear un lenguaje de programación que fuera fácil de leer y que favoreciera la productividad, evitando la complejidad innecesaria de otros lenguajes de la época.
+
+Python fue lanzado oficialmente en 1991 y, desde sus primeros años, llamó la atención por su sintaxis clara y su capacidad para ejecutar tareas complejas con pocas líneas de código. Una de las decisiones clave fue hacerlo código abierto, permitiendo a cualquier persona estudiarlo, mejorarlo y contribuir a su crecimiento.
